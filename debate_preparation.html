@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .navbar {
+            width: 100%;
+            background: linear-gradient(90deg, #003366 0%, #00c6ff 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 1vw 0;
+            margin-bottom: 2vw;
+            border-radius: 1vw;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .navbar a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin: 0 2vw;
+            padding: 0.5vw 1vw;
+            border-radius: 0.5vw;
+            transition: background 0.2s, color 0.2s;
+        }
+        .navbar a:hover, .navbar a.active {
+            background: #fff;
+            color: #003366;
+        }
+        @media (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                padding: 2vw 0;
+            }
+            .navbar a {
+                margin: 1vw 0;
+                font-size: 1rem;
+            }
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debate Preparation - Financial Leadership Skills</title>
+    <style>
+        body {
+            margin: 2vw;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            font-weight: 600;
+            line-height: 1.5;
+            min-height: 100vh;
+        }
+        /* Responsive container using max-width and % */
+        .container {
+            max-width: 800px;
+            width: 95vw;
+            margin: 4vw auto;
+            background: #fff;
+            border-radius: 2vw;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+            padding: 4vw 5vw;
+            border: 0.4vw solid #0055a5;
+            border-style: double;
+            border-image: linear-gradient(90deg, #003366, #00c6ff) 1;
+            box-sizing: border-box;
+            transition: all 0.3s;
+        }
+        /* Spacing for paragraphs, lists, and headers */
+        p, ul, h2 {
+            margin-bottom: 2vw;
+        }
+        section, .container > *:not(:last-child) {
+            margin-bottom: 3vw;
+        }
+        h1, h2 {
+            text-align: center;
+            font-weight: 700;
+            /* Responsive font size */
+            font-size: clamp(1.5rem, 3vw, 2.5rem);
+        }
+        ul {
+            margin-left: 2vw;
+        }
+        p {
+            text-align: justify;
+            font-size: clamp(1rem, 2vw, 1.2rem);
+        }
+        /* Flexbox for vertical centering if needed */
+        html, body {
+            height: 100%;
+        }
+        /* Responsive adjustments for tablets */
+        @media (max-width: 900px) {
+            .container {
+                max-width: 98vw;
+                padding: 3vw 2vw;
+                border-radius: 3vw;
+            }
+        }
+        /* Responsive adjustments for small screens and landscape */
+        @media (max-width: 600px), (max-height: 500px) {
+            .container {
+                padding: 2vw 1vw;
+                border-radius: 4vw;
+            }
+            body {
+                margin: 1vw;
+            }
+            h1, h2 {
+                font-size: clamp(1.1rem, 4vw, 1.5rem);
+            }
+        }
+        /* Orientation-specific tweaks */
+        @media (orientation: landscape) {
+            .container {
+                margin-top: 2vw;
+                margin-bottom: 2vw;
+            }
+        }
+        /*
+        Responsive design tips:
+        - Use vw (viewport width) and clamp() for scalable spacing and font sizes.
+        - Use media queries for breakpoints (max-width, max-height, orientation).
+        - Use max-width and % for containers to avoid overflow.
+        - Test in browser dev tools for different devices and angles.
+        */
+        .header {
+            background: linear-gradient(90deg, #003366 0%, #0055a5 100%);
+            color: #fff;
+            padding: 40px 0 20px 0;
+            text-align: center;
+            margin-bottom: 24px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+            padding: 32px;
+            border: 3px solid #0055a5;
+            border-style: double;
+            border-image: linear-gradient(90deg, #003366, #00c6ff) 1;
+        }
+        h1, h2 {
+            margin-top: 0;
+            text-align: center;
+            font-weight: 700;
+        }
+        ul {
+            margin-top: 0;
+        }
+        p {
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="debate_preparation.html" class="active">Debate Preparation</a>
+        <a href="history_of_foundations.html">History of Foundations</a>
+        <a href="campus_capital.html">Campus Capital</a>
+        <a href="strathmore_student_recognition.html">Student Recognition</a>
+    </nav>
+    <div class="header">
+        <h1>The Great Debate Preparation: Financial Leadership Skills</h1>
+        <p>Student Council Elections  -Strathmore University</p>
+    </div>
+    <div class="container">
+        <h2>Candidate Manifesto Key Points</h2>
+        <ul>
+            <li>Increase student flea markets</li>
+            <li>Introduce developers' pitch markets</li>
+            <li>Revamp the Elimisha program</li>
+            <li>Ensure proceeds from flea markets and pitch markets are accountably directed to the Elimisha fund</li>
+            <li>Actively seek collaborative opportunities with corporate giants in the East African market</li>
+        </ul>
+        <h2>Debate Preparation Tips</h2>
+        <ul>
+            <li>Review the manifesto and anticipate related questions</li>
+            <li>Prepare clear, concise responses for each key point</li>
+            <li>Research current trends in student leadership and financial management</li>
+            <li>Practice public speaking and rebuttal techniques</li>
+        </ul>
+        <p><strong>Date of Debate:</strong> Tomorrow</p>
+        <h2>References</h2>
+        <p>American Psychological Association. (2020). <i>Publication manual of the American Psychological Association</i> (7th ed.). Washington, DC: Author.</p>
+        <p>Astin, A. W. (1993). <i>What matters in college? Four critical years revisited</i>. Jossey-Bass.</p>
+        <p>Komives, S. R., & Wagner, W. (Eds.). (2016). <i>Leadership for a better world: Understanding the social change model of leadership development</i> (2nd ed.). Jossey-Bass.</p>
+    </div>
+</body>
+</html>
